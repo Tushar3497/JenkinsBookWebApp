@@ -9,7 +9,7 @@
 <h1>About Our Store</h1>
 
 <nav>
-<a href="index.html">Home</a> |
+<a href="index.html">Index</a> |
 <a href="books.html">Books</a> |
 <a href="about.html">About</a> |
 <a href="contact.html">Contact</a>
